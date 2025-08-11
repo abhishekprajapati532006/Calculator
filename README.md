@@ -27,7 +27,7 @@ Calculator/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com//Calculator.git
+git clone https://github.com/abhishekprajapatt/Calculator.git
 ```
 
 2. Open the `index.html` file in any web browser.
