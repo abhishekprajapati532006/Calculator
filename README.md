@@ -46,6 +46,7 @@ That’s it! You’re ready to calculate ✨
 - Add scientific functions (sin, cos, log, etc.)  
 - Light/Dark mode toggle  
 - Better error handling
+- Better ui/ux pages
 
 ## 📄 License
 
